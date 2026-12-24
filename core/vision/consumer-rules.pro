@@ -1,0 +1,2 @@
+-keep class org.opencv.** { *; }
+-keep class com.chessmind.ai.core.vision.** { *; }
