@@ -1,6 +1,0 @@
--keepattributes *Annotation*
--keep class kotlinx.serialization.** { *; }
--keep class org.opencv.** { *; }
--keep class com.chessmind.ai.** { *; }
--dontwarn okhttp3.**
--dontwarn okio.**

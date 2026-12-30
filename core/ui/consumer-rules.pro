@@ -1,1 +1,0 @@
--keep class com.chessmind.ai.core.ui.** { *; }
