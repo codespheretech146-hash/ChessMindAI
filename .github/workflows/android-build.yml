@@ -41,7 +41,7 @@ jobs:
 
       - name: Fetch official Stockfish ARM64 binary
         env:
-          STOCKFISH_VERSION: sf_18
+          STOCKFISH_VERSION: sf_19
         run: |
           chmod +x scripts/fetch-stockfish.sh
           ./scripts/fetch-stockfish.sh
